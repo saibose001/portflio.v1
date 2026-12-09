@@ -93,7 +93,7 @@ export const portfolioData = {
      * Place your actual photograph inside `public/images/profile.jpg`
      * or update this path to match your filename.
      */
-    profileImagePath: 'public/images/profile2.jpg',
+    profileImagePath: '/images/profile2.jpg',
     profileImageAlt: 'Portrait of Sai Bose Mudarakola',
   },
 
