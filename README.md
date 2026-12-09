@@ -39,7 +39,7 @@ The portfolio presents projects, technical skills, internships, education, achie
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/saibose-portfolio.git
+git clone https://github.com/saibose001/saibose-portfolio.git
 cd saibose-portfolio
 ```
 
